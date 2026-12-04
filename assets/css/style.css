@@ -2459,3 +2459,203 @@ body::after {
     object-position: center 25%;
     border-radius: inherit;
 }
+
+
+/* =========================================
+   VENTURES PAGE
+========================================= */
+
+.venture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 42px;
+}
+
+.venture-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 390px;
+    padding: 30px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    background: linear-gradient(145deg, rgba(18, 31, 52, .88), rgba(8, 15, 28, .96));
+    transition: transform .3s ease, border-color .3s ease;
+}
+
+.venture-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(75, 164, 255, .55);
+}
+
+.venture-featured {
+    grid-column: 1 / -1;
+    min-height: 360px;
+    background:
+        radial-gradient(circle at 85% 15%, rgba(0, 153, 255, .16), transparent 34%),
+        linear-gradient(145deg, rgba(18, 31, 52, .96), rgba(8, 15, 28, .98));
+}
+
+.venture-top,
+.venture-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.venture-number {
+    color: var(--text-muted);
+    font-family: "DM Mono", monospace;
+    font-size: .68rem;
+    letter-spacing: .08em;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 11px;
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    font-size: .68rem;
+    white-space: nowrap;
+}
+
+.status-progress {
+    color: #73c7ff;
+    border-color: rgba(73, 175, 255, .3);
+    background: rgba(73, 175, 255, .08);
+}
+
+.status-concept {
+    color: #c3b3ff;
+    background: rgba(150, 120, 255, .08);
+}
+
+.status-exploring {
+    color: #8fe3c3;
+    background: rgba(80, 220, 170, .07);
+}
+
+.venture-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 66px;
+    height: 66px;
+    margin: 30px 0 20px;
+    border: 1px solid rgba(74, 166, 255, .3);
+    border-radius: 18px;
+    background: rgba(30, 115, 210, .12);
+    color: #a5d8ff;
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.venture-symbol span {
+    color: #58b9ff;
+    font-size: .85rem;
+}
+
+.venture-card h3 {
+    margin: 0 0 13px;
+    font-size: 1.5rem;
+}
+
+.venture-card > p {
+    max-width: 620px;
+    color: var(--text-muted);
+    font-size: .94rem;
+    line-height: 1.8;
+}
+
+.venture-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0 25px;
+}
+
+.venture-tags span {
+    padding: 7px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    color: var(--text-muted);
+    font-size: .72rem;
+}
+
+.venture-bottom {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: .78rem;
+}
+
+.venture-bottom .text-link {
+    color: #76c8ff;
+    text-decoration: none;
+}
+
+.venture-bottom .text-link:hover {
+    color: #fff;
+}
+
+.venture-cta-section {
+    padding-top: 20px;
+}
+
+.venture-cta {
+    padding: 55px 35px;
+    border: 1px solid var(--border-color);
+    border-radius: 22px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 50% 0%, rgba(0, 145, 255, .15), transparent 55%),
+        rgba(12, 23, 40, .8);
+}
+
+.venture-cta h2 {
+    margin: 15px 0;
+}
+
+.venture-cta p {
+    max-width: 570px;
+    margin: 0 auto 25px;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+    .venture-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .venture-featured {
+        grid-column: auto;
+    }
+
+    .venture-card {
+        min-height: auto;
+        padding: 24px;
+    }
+
+    .venture-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 430px) {
+    .venture-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .venture-cta {
+        padding: 38px 22px;
+    }
+}
