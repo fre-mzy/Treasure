@@ -1594,4 +1594,438 @@ body::after {
         opacity: 1;
         transform: none;
     }
+   
+/* =========================================
+   FEATURED PROJECT SHOWCASE - NEW LAYOUT
+========================================= */
+
+.featured-projects {
+    overflow: hidden;
+}
+
+.featured-main-project {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 42px;
+    align-items: center;
+    padding: 32px;
+    margin-top: 38px;
+    background: rgba(13, 25, 43, 0.78);
+    border: 1px solid rgba(116, 173, 230, 0.14);
+    border-radius: 22px;
+}
+
+.featured-main-visual {
+    min-height: 340px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background:
+        radial-gradient(circle at 50% 50%, rgba(0, 153, 255, 0.18), transparent 55%),
+        linear-gradient(145deg, #10243d, #07111f);
+    border: 1px solid rgba(99, 176, 255, 0.14);
+}
+
+.featured-visual-top,
+.featured-visual-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    color: #91aac5;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.visual-status-dot,
+.hgi-mini-indicator {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #36d9a0;
+    box-shadow: 0 0 12px rgba(54, 217, 160, 0.7);
+}
+
+.featured-trading-screen {
+    width: 100%;
+    padding: 20px;
+    background: rgba(5, 15, 28, 0.8);
+    border: 1px solid rgba(105, 173, 255, 0.15);
+    border-radius: 12px;
+}
+
+.trading-screen-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-family: "DM Mono", monospace;
+    color: #8fa9c8;
+    font-size: 10px;
+}
+
+.trading-screen-heading strong {
+    color: #ffffff;
+    font-family: "Manrope", sans-serif;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.trading-chart {
+    height: 145px;
+    margin: 20px 0;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(105, 173, 255, 0.15);
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 35px,
+        rgba(105, 173, 255, 0.08) 36px
+    );
+}
+
+.trading-chart-bars {
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    gap: 9px;
+    padding: 0 8px;
+}
+
+.trading-chart-bars span {
+    flex: 1;
+    max-width: 19px;
+    background: linear-gradient(
+        to top,
+        #0879d5,
+        #43c8ff
+    );
+    border-radius: 3px 3px 0 0;
+    opacity: 0.85;
+}
+
+.trading-chart-line {
+    position: absolute;
+    z-index: 1;
+    left: 5%;
+    right: 5%;
+    top: 48%;
+    height: 2px;
+    transform: rotate(-9deg);
+    background: #4ed7ff;
+    box-shadow: 0 0 12px rgba(78, 215, 255, 0.65);
+}
+
+.trading-screen-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 9px;
+    color: #7e9bb9;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+}
+
+.featured-main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.featured-main-content h3 {
+    margin: 18px 0 14px;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.2;
+}
+
+.featured-main-content p,
+.secondary-project-content p {
+    color: var(--text-muted, #9aabc0);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.featured-main-content .card-tags {
+    margin: 12px 0 24px;
+}
+
+.featured-main-content .text-link,
+.secondary-project-content .text-link {
+    margin-top: 8px;
+}
+
+.featured-main-content .project-status,
+.secondary-project-content .project-status {
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.7px;
+}
+
+.secondary-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.secondary-project-card {
+    overflow: hidden;
+    border: 1px solid rgba(116, 173, 230, 0.14);
+    border-radius: 18px;
+    background: rgba(13, 25, 43, 0.7);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.secondary-project-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(76, 177, 255, 0.4);
+}
+
+.secondary-project-visual {
+    min-height: 205px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: linear-gradient(145deg, #10243d, #091321);
+}
+
+.secondary-project-number {
+    position: absolute;
+    top: 15px;
+    left: 18px;
+    color: rgba(125, 180, 233, 0.6);
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+}
+
+.visual-caption {
+    position: absolute;
+    bottom: 15px;
+    left: 18px;
+    color: #89a5c4;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.secondary-project-content {
+    padding: 24px;
+}
+
+.secondary-project-content h3 {
+    margin: 14px 0 10px;
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.secondary-project-content .card-tags {
+    margin: 16px 0 20px;
+}
+
+/* Attendance illustration */
+
+.attendance-visual {
+    background:
+        radial-gradient(circle, rgba(0, 166, 255, 0.15), transparent 60%),
+        linear-gradient(145deg, #10243d, #091321);
+}
+
+.attendance-scan {
+    width: 112px;
+    height: 132px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(69, 190, 255, 0.6);
+    border-radius: 48% 48% 42% 42%;
+    box-shadow: 0 0 32px rgba(0, 157, 255, 0.12);
+}
+
+.attendance-face {
+    width: 66px;
+    height: 90px;
+    position: relative;
+    border: 2px solid #48baff;
+    border-radius: 48% 48% 44% 44%;
+}
+
+.attendance-eye {
+    width: 6px;
+    height: 6px;
+    position: absolute;
+    top: 34px;
+    border-radius: 50%;
+    background: #7ad9ff;
+}
+
+.eye-one {
+    left: 15px;
+}
+
+.eye-two {
+    right: 15px;
+}
+
+.attendance-mouth {
+    width: 18px;
+    height: 8px;
+    position: absolute;
+    bottom: 17px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-bottom: 2px solid #7ad9ff;
+    border-radius: 50%;
+}
+
+.attendance-scan-line {
+    position: absolute;
+    left: -8px;
+    right: -8px;
+    top: 50%;
+    height: 1px;
+    background: #45d4ff;
+    box-shadow: 0 0 12px #45d4ff;
+    animation: attendance-scan 3s ease-in-out infinite alternate;
+}
+
+@keyframes attendance-scan {
+    from { transform: translateY(-35px); }
+    to { transform: translateY(35px); }
+}
+
+/* HGI illustration */
+
+.hgi-visual {
+    background:
+        radial-gradient(circle at 50% 45%, rgba(0, 153, 255, 0.16), transparent 60%),
+        linear-gradient(145deg, #10243d, #091321);
+}
+
+.hgi-mini-dashboard {
+    width: min(78%, 340px);
+    padding: 15px;
+    border: 1px solid rgba(106, 176, 255, 0.2);
+    border-radius: 9px;
+    background: rgba(5, 15, 28, 0.85);
+}
+
+.hgi-mini-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #9db6d2;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+}
+
+.hgi-mini-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+    margin: 15px 0;
+}
+
+.hgi-mini-metrics span {
+    height: 38px;
+    border: 1px solid rgba(106, 176, 255, 0.15);
+    border-radius: 5px;
+    background: rgba(42, 112, 174, 0.18);
+}
+
+.hgi-mini-chart {
+    height: 65px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 5px;
+    background: rgba(42, 112, 174, 0.08);
+}
+
+.hgi-mini-chart i {
+    flex: 1;
+    height: 40%;
+    border-radius: 2px 2px 0 0;
+    background: linear-gradient(to top, #0879d5, #43c8ff);
+}
+
+.hgi-mini-chart i:nth-child(2) { height: 65%; }
+.hgi-mini-chart i:nth-child(3) { height: 48%; }
+.hgi-mini-chart i:nth-child(4) { height: 85%; }
+.hgi-mini-chart i:nth-child(5) { height: 72%; }
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+    .featured-main-project {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .featured-main-visual {
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .featured-main-project {
+        padding: 16px;
+        margin-top: 25px;
+    }
+
+    .featured-main-visual {
+        min-height: 255px;
+        padding: 14px;
+    }
+
+    .featured-trading-screen {
+        padding: 13px;
+    }
+
+    .trading-chart {
+        height: 110px;
+    }
+
+    .trading-screen-footer {
+        font-size: 8px;
+    }
+
+    .secondary-project-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 18px;
+    }
+
+    .secondary-project-visual {
+        min-height: 190px;
+    }
+
+    .secondary-project-content {
+        padding: 20px;
+    }
+
+    .secondary-project-content h3 {
+        font-size: 19px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .attendance-scan-line {
+        animation: none;
+    }
+
+    .secondary-project-card {
+        transition: none;
+    }
+
 }
