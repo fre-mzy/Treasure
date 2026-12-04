@@ -1595,6 +1595,8 @@ body::after {
         transform: none;
     }
    
+}
+
 /* =========================================
    FEATURED PROJECT SHOWCASE - NEW LAYOUT
 ========================================= */
@@ -2027,5 +2029,4 @@ body::after {
     .secondary-project-card {
         transition: none;
     }
-
 }
