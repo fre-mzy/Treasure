@@ -53,6 +53,12 @@ require_once __DIR__ . '/includes/header.php';
             <div class="hero-visual" data-reveal>
 
                 <div class="hero-glow"></div>
+                <div class="hero-profile">
+    <img
+        src="assets/images/profile.jpg"
+        alt="Treasure Olabisi — Software Developer and AI & Data Technologist"
+    >
+</div>
 
                 <div class="visual-orbit orbit-one"></div>
                 <div class="visual-orbit orbit-two"></div>
