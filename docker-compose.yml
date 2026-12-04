@@ -1,0 +1,9 @@
+services:
+  fremzy-tech:
+    build: .
+    container_name: fremzy-tech
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+    restart: unless-stopped
