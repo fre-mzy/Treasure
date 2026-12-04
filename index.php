@@ -201,201 +201,226 @@ require_once __DIR__ . '/includes/header.php';
 
 
     <!-- FEATURED PROJECTS -->
-    <section class="section featured-projects">
-        <div class="container">
+  
+<!-- FEATURED PROJECTS -->
+<section class="section featured-projects">
+    <div class="container">
 
-            <div class="section-heading" data-reveal>
-                <div>
-                    <p class="section-label">SELECTED WORK</p>
-                    <h2>Ideas turned into <span class="gradient-text">projects.</span></h2>
+        <div class="section-heading" data-reveal>
+            <div>
+                <p class="section-label">SELECTED WORK / 01—03</p>
+                <h2>Ideas turned into <span class="gradient-text">projects.</span></h2>
+            </div>
+
+            <a href="projects.php" class="text-link">
+                View all projects <span aria-hidden="true">↗</span>
+            </a>
+        </div>
+
+
+        <!-- FEATURED PROJECT -->
+        <article class="featured-main-project" data-reveal>
+
+            <div class="featured-main-visual">
+                <div class="featured-visual-top">
+                    <span>TRADING INTELLIGENCE SYSTEM</span>
+                    <span class="visual-status-dot"></span>
+                </div>
+
+                <div class="featured-trading-screen">
+
+                    <div class="trading-screen-heading">
+                        <span>MARKET INTELLIGENCE</span>
+                        <strong>XAUUSD</strong>
+                    </div>
+
+                    <div class="trading-chart">
+                        <div class="trading-chart-line"></div>
+
+                        <div class="trading-chart-bars">
+                            <span style="height:32%"></span>
+                            <span style="height:45%"></span>
+                            <span style="height:38%"></span>
+                            <span style="height:58%"></span>
+                            <span style="height:48%"></span>
+                            <span style="height:72%"></span>
+                            <span style="height:62%"></span>
+                            <span style="height:84%"></span>
+                            <span style="height:76%"></span>
+                            <span style="height:96%"></span>
+                        </div>
+                    </div>
+
+                    <div class="trading-screen-footer">
+                        <span>TECHNICAL ANALYSIS</span>
+                        <span>STATISTICAL MODELS</span>
+                        <span>TELEGRAM SIGNALS</span>
+                    </div>
+
+                </div>
+
+                <div class="featured-visual-bottom">
+                    <span>01 / FLAGSHIP PROJECT</span>
+                    <span>AI + DATA</span>
+                </div>
+            </div>
+
+
+            <div class="featured-main-content">
+
+                <span class="project-status">
+                    <span class="status-dot"></span>
+                    OPERATIONAL · SIGNAL DELIVERY
+                </span>
+
+                <h3>Trading Intelligence Bot</h3>
+
+                <p>
+                    A Telegram-based market intelligence system
+                    designed to scan XAUUSD and cryptocurrency
+                    markets using technical indicators, statistical
+                    models and a machine-learning component.
+                </p>
+
+                <p>
+                    It processes market information and delivers
+                    trading signals through Telegram. It does not
+                    execute trades automatically.
+                </p>
+
+                <div class="card-tags">
+                    <span>Python</span>
+                    <span>Machine Learning</span>
+                    <span>Statistics</span>
+                    <span>Telegram API</span>
                 </div>
 
                 <a href="projects.php" class="text-link">
-                    View all projects <span aria-hidden="true">↗</span>
+                    Explore project <span aria-hidden="true">↗</span>
                 </a>
-            </div>
-
-
-            <div class="project-preview">
-
-                <div class="project-art trading-art" data-reveal>
-                    <div class="art-topline">
-                        <span>TRADING INTELLIGENCE</span>
-                        <span class="art-live-dot"></span>
-                    </div>
-
-                    <div class="trading-visual">
-                        <div class="chart-bars">
-                            <span style="height: 30%"></span>
-                            <span style="height: 45%"></span>
-                            <span style="height: 37%"></span>
-                            <span style="height: 65%"></span>
-                            <span style="height: 52%"></span>
-                            <span style="height: 78%"></span>
-                            <span style="height: 60%"></span>
-                            <span style="height: 90%"></span>
-                            <span style="height: 72%"></span>
-                            <span style="height: 100%"></span>
-                        </div>
-                    </div>
-
-                    <div class="art-bottomline">
-                        <span>XAUUSD / CRYPTO</span>
-                        <span>TELEGRAM BOT</span>
-                    </div>
-                </div>
-
-
-                <div class="project-info" data-reveal>
-                    <span class="project-status">
-                        OPERATIONAL · SIGNAL DELIVERY
-                    </span>
-
-                    <h3>Trading Intelligence Bot</h3>
-
-                    <p class="project-summary">
-                        A Telegram-based market intelligence tool
-                        that scans XAUUSD and cryptocurrency markets,
-                        combining technical indicators and statistical
-                        analysis with a machine-learning component.
-                    </p>
-
-                    <p>
-                        Designed to support structured market
-                        observation and signal delivery. It does not
-                        execute trades automatically.
-                    </p>
-
-                    <a href="projects.php" class="text-link">
-                        Explore project <span aria-hidden="true">↗</span>
-                    </a>
-                </div>
 
             </div>
 
+        </article>
 
-            <div class="project-preview reverse">
 
-                <div class="project-art attendance-art" data-reveal>
-                    <div class="attendance-window">
+        <!-- SECONDARY PROJECTS -->
+        <div class="secondary-project-grid">
 
-                        <div class="window-controls">
-                            <span></span>
-                            <span></span>
-                            <span></span>
+            <article class="secondary-project-card" data-reveal>
+
+                <div class="secondary-project-visual attendance-visual">
+
+                    <span class="secondary-project-number">02</span>
+
+                    <div class="attendance-scan">
+                        <div class="attendance-face">
+                            <span class="attendance-eye eye-one"></span>
+                            <span class="attendance-eye eye-two"></span>
+                            <span class="attendance-mouth"></span>
                         </div>
-
-                        <div class="face-frame">
-                            <div class="face-outline">
-                                <span class="face-eye left-eye"></span>
-                                <span class="face-eye right-eye"></span>
-                                <span class="face-mouth"></span>
-                            </div>
-                            <span class="scan-line"></span>
-                        </div>
-
-                        <p>FACIAL RECOGNITION</p>
-                        <span class="recognition-status">
-                            ATTENDANCE PROTOTYPE
-                        </span>
-
+                        <span class="attendance-scan-line"></span>
                     </div>
+
+                    <span class="visual-caption">FACE RECOGNITION</span>
+
                 </div>
 
+                <div class="secondary-project-content">
 
-                <div class="project-info" data-reveal>
                     <span class="project-status">
                         WORKING / TESTED PROTOTYPE
                     </span>
 
                     <h3>Facial Recognition Attendance System</h3>
 
-                    <p class="project-summary">
-                        A prototype developed to improve classroom
-                        attendance tracking through facial recognition.
+                    <p>
+                        A computer vision prototype that identifies
+                        students, records classroom attendance and
+                        supports Excel export for administrators.
                     </p>
 
-                    <p>
-                        The system matches captured faces against a
-                        stored database, records attendance and
-                        supports exporting attendance records to Excel
-                        for administrative use.
-                    </p>
+                    <div class="card-tags">
+                        <span>Python</span>
+                        <span>Computer Vision</span>
+                        <span>Excel</span>
+                    </div>
 
                     <a href="projects.php" class="text-link">
                         Explore project <span aria-hidden="true">↗</span>
                     </a>
+
                 </div>
 
-            </div>
+            </article>
 
 
-            <div class="project-preview">
+            <article class="secondary-project-card" data-reveal>
 
-                <div class="project-art hgi-art" data-reveal>
-                    <div class="hgi-dashboard">
+                <div class="secondary-project-visual hgi-visual">
 
-                        <div class="hgi-dashboard-header">
-                            <span>HGI / INTELLIGENCE</span>
-                            <span>IN DEVELOPMENT</span>
+                    <span class="secondary-project-number">03</span>
+
+                    <div class="hgi-mini-dashboard">
+
+                        <div class="hgi-mini-header">
+                            <span>HGI / OVERVIEW</span>
+                            <span class="hgi-mini-indicator"></span>
                         </div>
 
-                        <div class="hgi-dashboard-body">
-                            <div class="hgi-side"></div>
+                        <div class="hgi-mini-metrics">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
 
-                            <div class="hgi-content">
-                                <div class="hgi-heading"></div>
-
-                                <div class="hgi-metrics">
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-
-                                <div class="hgi-chart">
-                                    <i></i>
-                                    <i></i>
-                                    <i></i>
-                                    <i></i>
-                                    <i></i>
-                                    <i></i>
-                                </div>
-                            </div>
+                        <div class="hgi-mini-chart">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
                         </div>
 
                     </div>
+
+                    <span class="visual-caption">BUSINESS INTELLIGENCE</span>
+
                 </div>
 
+                <div class="secondary-project-content">
 
-                <div class="project-info" data-reveal>
                     <span class="project-status">
                         IN DEVELOPMENT
                     </span>
 
                     <h3>Hotel Growth Intelligence</h3>
 
-                    <p class="project-summary">
+                    <p>
                         A business intelligence initiative focused
-                        on discovering and evaluating hotels in Lagos,
-                        Nigeria.
+                        on identifying hotels in Lagos and evaluating
+                        opportunities to improve their digital presence.
                     </p>
 
-                    <p>
-                        The planned workflow identifies digital
-                        presence gaps and opportunities around hotel
-                        websites, booking systems and Google Business
-                        Profiles.
-                    </p>
+                    <div class="card-tags">
+                        <span>Python</span>
+                        <span>Automation</span>
+                        <span>Business Intelligence</span>
+                    </div>
 
                     <a href="projects.php" class="text-link">
                         Explore project <span aria-hidden="true">↗</span>
                     </a>
+
                 </div>
 
-            </div>
+            </article>
 
         </div>
-    </section>
+
+    </div>
+</section>
+
 
 
     <!-- CLOSING CTA -->
