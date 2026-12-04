@@ -31,13 +31,16 @@ require_once __DIR__ . '/includes/header.php';
             <div class="about-visual" data-reveal>
                 <div class="profile-frame">
 
-                    <div class="profile-placeholder">
-                        <span class="profile-initials">TO</span>
-                        <span class="profile-placeholder-label">
-                            SOFTWARE · AI · DATA
-                        </span>
-                    </div>
-
+                  <div class="profile-placeholder">
+    <img
+        src="assets/images/profile.jpg"
+        alt="Portrait of Treasure Olabisi"
+        class="profile-photo"
+    >
+    <span class="profile-placeholder-label">
+        SOFTWARE · AI · DATA
+    </span>
+</div>
                     <div class="profile-decoration decoration-one"></div>
                     <div class="profile-decoration decoration-two"></div>
 
