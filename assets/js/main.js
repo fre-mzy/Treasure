@@ -220,3 +220,57 @@ document.addEventListener("DOMContentLoaded", () => {
     document.documentElement.classList.add("js-ready");
 
 });
+
+
+/* =========================================
+   CONTACT FORM ENHANCEMENTS
+========================================= */
+
+document.addEventListener('DOMContentLoaded', () => {
+    const contactForm = document.querySelector('.contact-form');
+
+    if (!contactForm) return;
+
+    const submitButton = contactForm.querySelector(
+        'button[type="submit"]'
+    );
+
+    if (!submitButton) return;
+
+    const originalButtonText = submitButton.innerHTML;
+
+    contactForm.addEventListener('submit', (event) => {
+        if (!contactForm.checkValidity()) {
+            return;
+        }
+
+        submitButton.disabled = true;
+        submitButton.setAttribute('aria-busy', 'true');
+        submitButton.innerHTML = 'Sending message...';
+
+        // The browser will now submit the form normally.
+    });
+
+    // Restore the button if the user returns to this page
+    // using browser back/forward navigation.
+    window.addEventListener('pageshow', () => {
+        submitButton.disabled = false;
+        submitButton.removeAttribute('aria-busy');
+        submitButton.innerHTML = originalButtonText;
+    });
+});
+
+/* =========================================
+   ACCESSIBILITY: ESCAPE KEY
+   Keep existing navigation Escape handling.
+========================================= */
+
+document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+
+    const openPopover = document.querySelector('[aria-expanded="true"]');
+
+    if (openPopover && openPopover.classList.contains('menu-toggle')) {
+        openPopover.click();
+    }
+});
