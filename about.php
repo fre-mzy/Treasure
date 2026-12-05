@@ -33,7 +33,7 @@ require_once __DIR__ . '/includes/header.php';
 
                   <div class="profile-placeholder">
     <img
-        src="assets/images/profile.jpg"
+        src="assets/images/profile~2.jpg"
         alt="Portrait of Treasure Olabisi"
         class="profile-photo"
     >
