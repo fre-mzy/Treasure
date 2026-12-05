@@ -55,7 +55,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="hero-glow"></div>
                 <div class="hero-profile">
     <img
-        src="assets/images/profile.png"
+        src="assets/images/profile~2.jpg"
         alt="Treasure Olabisi — Software Developer and AI & Data Technologist"
     >
 </div>
